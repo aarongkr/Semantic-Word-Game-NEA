@@ -19,7 +19,7 @@ class InputHandler {
       this.errorMessage = 'Letters only';
       return;
     }
-    if (this.currentInput.length >= 45) {
+    if (this.currentInput.length >= 28) {
       this.errorMessage = 'Character limit reached';
       return;
     }
